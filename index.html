@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Child NGO | Sensitizing the Global Child</title>
+    <style>
+        /* Modern, Clean Styles Tailored for an NGO */
+        :root {
+            --primary: #2e7d32;
+            /* Deep Trustworthy Green */
+            --secondary: #f57c00;
+            /* Warm Accent Orange */
+            --dark: #263238;
+            --light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        header {
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1200') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e65100;
+        }
+
+        .section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid var(--primary);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--dark);
+        }
+
+        .contact-info {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .info-item {
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .info-item strong {
+            color: var(--primary);
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Favorite Child</a>
+            <nav class="nav-links">
+                <a href="#about">About Us</a>
+                <a href="#focus">Our Focus</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Showcase Section -->
+    <section class="hero">
+        <h1>Sensitizing the Global Child</h1>
+        <p>Creating vital societal awareness and protecting the future of our children, starting from Nigeria to the
+            world.</p>
+        <a href="#contact" class="btn">Get In Touch</a>
+    </section>
+
+    <!-- About Section (Your exact description) -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Our NGO</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center; font-size: 18px; line-height: 1.8;">
+            <p><strong>Favorite child</strong> is a non-governmental organization temporarily located in Nigeria. It is
+                an organization formed by Westland University students for the sensitization of the Nigerian child and
+                every child in the world at large.</p>
+            <p>It is aimed at creating awareness amongst children on important societal issues like child abuse, drug
+                abuse, sex education, child molestation and trafficking, drug misuse, and more.</p>
+        </div>
+    </section>
+
+    <!-- Focus Areas Section -->
+    <section id="focus" class="section" style="background-color: #fff;">
+        <h2 class="section-title">Our Core Focus Areas</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Child Protection</h3>
+                <p>Combating child abuse, molestation, and human trafficking through intense community sensitization,
+                    safety education, and advocacy.</p>
+            </div>
+            <div class="card">
+                <h3>Substance Awareness</h3>
+                <p>Educating vulnerable youth on the severe dangers of drug abuse and medicine misuse, helping them
+                    build resilience against societal pressures.</p>
+            </div>
+            <div class="card">
+                <h3>Sex Education</h3>
+                <p>Providing age-appropriate, vital reproductive and boundary health education to empower children and
+                    safeguard their personal autonomy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Google Business Profile Details -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-info" style="max-width: 600px; margin: 0 auto;">
+            <div class="info-item">
+                <strong>📍 Address:</strong> Km 2 Ejigbo-Iwo Rd, Iwara 536895, Osun State, Nigeria
+            </div>
+            <div class="info-item">
+                <strong>📞 Phone:</strong> 0816 217 1229
+            </div>
+            <div class="info-item">
+                <strong>⏰ Hours:</strong> Opens at 8:00 AM (Thursday)
+            </div>
+            <div class="info-item" style="margin-top: 30px; text-align: center;">
+                <p><em>Proudly founded by the dedicated students of Westland University.</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Favorite Child NGO. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
